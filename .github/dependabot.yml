@@ -10,6 +10,9 @@ updates:
     semver-major-days: 30
     semver-minor-days: 7
     semver-patch-days: 3
+  groups:
+    bundler-version-updates:
+      patterns: ["*"]
 - package-ecosystem: github-actions
   directory: "/"
   schedule:
@@ -17,3 +20,6 @@ updates:
   open-pull-requests-limit: 10
   cooldown:
     default-days: 3
+  groups:
+    github-actions-version-updates:
+      patterns: ["*"]
